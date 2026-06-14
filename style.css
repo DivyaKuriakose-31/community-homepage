@@ -1,0 +1,178 @@
+/* Universal Reset & Typography Defaults */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Using highly readable sans-serif system stacks */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7; /* Increased line-height for easier text reading */
+    color: #2c3e50;
+    background-color: #fcfcfc;
+}
+
+/* Navigation Typography & Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1b4332; /* Deep school green */
+    padding: 1.2rem 2rem;
+}
+
+.nav-logo {
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 1.5rem;
+}
+
+.nav-links a {
+    color: #d8f3dc;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #ffffff;
+    border-bottom: 2px solid #52b788;
+}
+
+/* Hero Section Formatting */
+.hero {
+    text-align: center;
+    background: linear-gradient(rgba(27, 67, 50, 0.85), rgba(45, 106, 79, 0.9)), url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=1200') center/cover;
+    color: #ffffff;
+    padding: 5rem 1.5rem;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    letter-spacing: -1px;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 2rem auto;
+    color: #f1f5f9;
+    font-weight: 300;
+}
+
+.cta-btn {
+    display: inline-block;
+    background-color: #52b788;
+    color: #ffffff;
+    padding: 0.75rem 1.8rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+/* Content Container & Grid Setup */
+.content-container {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+@media (min-width: 768px) {
+    .content-container {
+        grid-template-columns: 2.5fr 1fr;
+    }
+}
+
+/* Welcome Section Readability Tweaks */
+.welcome-section h2 {
+    font-size: 2rem;
+    color: #1b4332;
+    margin-bottom: 1.2rem;
+    letter-spacing: -0.5px;
+}
+
+.lead-text {
+    font-size: 1.15rem;
+    color: #40514e;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+
+.welcome-section p {
+    margin-bottom: 1.5rem;
+    text-align: justify;
+}
+
+/* Notice Board Layout */
+.notice-board {
+    background-color: #f4f9f4;
+    padding: 1.5rem;
+    border-radius: 6px;
+    border-top: 4px solid #1b4332;
+    align-self: start;
+}
+
+.notice-board h3 {
+    font-size: 1.2rem;
+    color: #1b4332;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.event-item {
+    margin-bottom: 1.2rem;
+    border-bottom: 1px dashed #ced4da;
+    padding-bottom: 0.8rem;
+}
+
+.event-item:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.date {
+    display: inline-block;
+    background-color: #2d6a4f;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    margin-bottom: 0.4rem;
+}
+
+.event-item p {
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+/* Footer Element styling */
+footer {
+    text-align: center;
+    background-color: #1b4332;
+    color: #d8f3dc;
+    padding: 1.5rem;
+    font-size: 0.85rem;
+    margin-top: 4rem;
+}
